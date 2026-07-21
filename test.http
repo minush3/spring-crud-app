@@ -1,0 +1,84 @@
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "John",
+  "email": "john@gmail.com",
+  "course": "Computer Science"
+}
+###
+
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "David",
+  "email": "david@gmail.com",
+  "course": "Software Engineering"
+}
+
+###
+
+GET http://localhost:8080/students/1
+
+###
+
+PUT http://localhost:8080/students/1
+Content-Type: application/json
+
+{
+  "name": "John Updated",
+  "email": "johnupdated@gmail.com",
+  "course": "Computer Science"
+}
+
+###
+
+GET http://localhost:8080/students
+
+###
+
+DELETE http://localhost:8080/students/1
+
+###
+
+
+GET http://localhost:8080/students
+
+###
+
+GET http://localhost:8080/students/999
+
+###
+
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "abc",
+  "course": ""
+}
+###
+GET http://localhost:8080/students/search?name=John
+
+###
+
+GET http://localhost:8080/students/page?page=0&size=5
+
+###
+
+GET http://localhost:8080/students/page
+
+###
+
+GET http://localhost:8080/students/page?sort=name,desc
+
+###
+
+GET http://localhost:8080/students/filter?course=Computer
+
+
+###
+
+GET http://localhost:8080/students/filter?course=ABC
