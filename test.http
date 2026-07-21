@@ -82,3 +82,85 @@ GET http://localhost:8080/students/filter?course=Computer
 ###
 
 GET http://localhost:8080/students/filter?course=ABC
+
+###
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name":"",
+  "email":"wrongemail",
+  "course":""
+}
+
+###
+
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+"name": "Michael",
+"email": "michael@gmail.com",
+"course": "Software Engineering"
+}
+
+###
+GET http://localhost:8080/students
+
+###
+GET http://localhost:8080/students/4
+
+###
+GET http://localhost:8080/students/99
+
+###
+PUT http://localhost:8080/students/4
+Content-Type: application/json
+
+{
+  "name": "Michael Updated",
+  "email": "michael.updated@gmail.com",
+  "course": "Computer Science"
+}
+###
+GET http://localhost:8080/students/4-
+
+###
+PUT http://localhost:8080/students/4
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "wrong-email",
+  "course": ""
+}
+###
+PUT http://localhost:8080/students/99
+Content-Type: application/json
+
+{
+  "name": "Test Student",
+  "email": "test@gmail.com",
+  "course": "Computer Science"
+}
+###
+DELETE http://localhost:8080/students/4
+
+###
+GET http://localhost:8080/students/4
+
+###
+DELETE http://localhost:8080/students/99
+
+###
+GET http://localhost:8080/students
+
+###
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "Test Student",
+  "email": "test@gmail.com",
+  "course": "Software Engineering"
+}
